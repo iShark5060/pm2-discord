@@ -11,7 +11,6 @@ This is a maintained fork of [FranciscoG/pm2-discord](https://github.com/Francis
 
 ## Requirements
 
-- Node 26 or newer
 - PM2 7.x
 
 ## Install

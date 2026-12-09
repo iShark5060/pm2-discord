@@ -2,7 +2,7 @@
 
 ## Org standards
 
-Quality gate: `pnpm run validate`. GitHub-hosted runners, not Blacksmith. Node 26, pnpm 12. Module-publish track: `release` event → build `dist/` onto the version tag and floating `v2` / `v2.x` tags.
+Quality gate: `pnpm run validate`. GitHub-hosted runners, not Blacksmith. Module-publish track: `release` event → build `dist/` onto the version tag and floating `v2` / `v2.x` tags.
 
 ## Overview
 
